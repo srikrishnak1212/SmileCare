@@ -64,6 +64,7 @@ export const CLINIC_CONFIG = {
       title: "General Dentistry",
       shortDesc: "Comprehensive checkups, cavity fillings, digital X-rays, and preventive care for lifelong oral health.",
       icon: "shield-check",
+      image: "/images/services/general-dentistry.png",
       duration: "30 - 45 mins",
       fullDesc: "General Dentistry forms the foundation of great oral health. We perform comprehensive digital examinations, low-radiation 3D intraoral scans, painless tooth-colored composite fillings, and custom oral hygiene instruction tailored to keep your teeth strong and cavity-free.",
       benefits: [
@@ -78,6 +79,7 @@ export const CLINIC_CONFIG = {
       title: "Teeth Whitening",
       shortDesc: "Professional laser whitening treatments to brighten your smile up to 8 shades in a single session.",
       icon: "sparkles",
+      image: "/images/services/teeth-whitening.png",
       duration: "45 - 60 mins",
       fullDesc: "Restore your smile's natural brilliance with our clinical-grade LED laser teeth whitening system. Our pH-balanced formula removes deep stubborn stains from coffee, tea, and aging without causing enamel sensitivity or gum irritation.",
       benefits: [
@@ -92,6 +94,7 @@ export const CLINIC_CONFIG = {
       title: "Root Canal Treatment",
       shortDesc: "Single-sitting microscopic root canal procedures to save infected teeth with zero discomfort.",
       icon: "activity",
+      image: "/images/services/root-canal.png",
       duration: "45 - 60 mins",
       fullDesc: "Don't let tooth pain compromise your day. Our micro-endodontic root canal treatments clean infected pulp using rotary titanium technology, soothing pain instantly and saving your natural tooth with painless local anesthesia.",
       benefits: [
@@ -106,6 +109,7 @@ export const CLINIC_CONFIG = {
       title: "Braces & Aligners",
       shortDesc: "Invisible clear aligners and modern aesthetic ceramic braces for a perfectly aligned, confident smile.",
       icon: "grid",
+      image: "/images/services/braces-aligners.png",
       duration: "30 mins consultation",
       fullDesc: "Straighten your teeth comfortably with virtually invisible clear aligners or low-profile ceramic braces. Using 3D intraoral scanner modeling, we map out your step-by-step smile transformation before treatment even begins.",
       benefits: [
@@ -120,6 +124,7 @@ export const CLINIC_CONFIG = {
       title: "Dental Implants",
       shortDesc: "Permanent, natural-looking titanium tooth replacements with lifetime durability and strength.",
       icon: "circle-dot",
+      image: "/images/services/dental-implants.png",
       duration: "60 mins procedure",
       fullDesc: "Dental implants look, feel, and function just like natural teeth. Using computer-guided surgical navigation, we place ultra-pure titanium implants that fuse with your bone to restore 100% chewing efficiency and facial aesthetics.",
       benefits: [
@@ -134,6 +139,7 @@ export const CLINIC_CONFIG = {
       title: "Teeth Cleaning & Scaling",
       shortDesc: "Ultrasonic scaling and polishing to eliminate plaque, calculus stains, and bad breath.",
       icon: "refresh-cw",
+      image: "/images/services/teeth-cleaning.png",
       duration: "30 - 40 mins",
       fullDesc: "Professional ultrasonic scaling removes hardened tartar and harmful bacterial biofilms that regular brushing cannot reach. Finished with air-polishing, your teeth will feel noticeably smoother and fresher.",
       benefits: [

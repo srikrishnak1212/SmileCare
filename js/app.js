@@ -86,7 +86,7 @@ function renderServices() {
     <div class="service-card reveal-up">
       <div>
         <div class="service-badge-icon">
-          <i data-feather="${service.icon}"></i>
+          <img src="${service.image}" alt="${service.title} Illustration" class="service-badge-img" loading="lazy">
         </div>
         <h3>${service.title}</h3>
         <p>${service.shortDesc}</p>
@@ -138,8 +138,8 @@ function openServiceModal(serviceId) {
   const content = document.getElementById('service-modal-content');
   content.innerHTML = `
     <div style="display: flex; align-items: center; gap: 16px; margin-bottom: 20px;">
-      <div class="service-badge-icon" style="margin-bottom: 0; background: var(--primary-gradient); color: #FFF;">
-        <i data-feather="${service.icon}"></i>
+      <div class="service-badge-icon" style="margin-bottom: 0;">
+        <img src="${service.image}" alt="${service.title}" class="service-badge-img">
       </div>
       <div>
         <h3 style="margin-bottom: 4px;">${service.title}</h3>
