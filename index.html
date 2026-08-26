@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SmileCare Dental Clinic — Award-Winning Modern Dental Care</title>
+  <meta name="description" content="Comfortable, modern, and personalized dental care by award-winning specialists. Contact SmileCare Dental Clinic via phone or WhatsApp.">
+  
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Feather Icons CDN -->
+  <script src="https://unpkg.com/feather-icons"></script>
+
+  <!-- Design System CSS -->
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+
+  <!-- ==========================================
+       STICKY NAVIGATION BAR
+       ========================================== -->
+  <header class="header" id="navbar">
+    <div class="container">
+      <a href="#home" class="logo">
+        <div class="logo-icon">
+          <i data-feather="smile"></i>
+        </div>
+        <span class="logo-text">Smile<span>Care</span></span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#doctors" class="nav-link">Doctors</a>
+        <a href="#achievements" class="nav-link">Achievements</a>
+        <a href="#gallery" class="nav-link">Gallery</a>
+        <a href="#testimonials" class="nav-link">Testimonials</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="tel:+918005557890" class="btn btn-primary btn-pulse" id="nav-call-btn">
+          <i data-feather="phone-call"></i> Call Us
+        </a>
+        <div class="hamburger" id="hamburger-toggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Overlay -->
+  <div class="mobile-drawer" id="mobile-drawer">
+    <a href="#home" class="nav-link mobile-link">Home</a>
+    <a href="#about" class="nav-link mobile-link">About</a>
+    <a href="#services" class="nav-link mobile-link">Services</a>
+    <a href="#doctors" class="nav-link mobile-link">Doctors</a>
+    <a href="#achievements" class="nav-link mobile-link">Achievements</a>
+    <a href="#gallery" class="nav-link mobile-link">Gallery</a>
+    <a href="#testimonials" class="nav-link mobile-link">Testimonials</a>
+    <a href="#contact" class="nav-link mobile-link">Contact</a>
+    <div style="display: flex; flex-direction: column; gap: 12px; width: 80%; max-width: 300px; margin-top: 12px;">
+      <a href="tel:+918005557890" class="btn btn-primary mobile-link" id="drawer-call-btn">
+        <i data-feather="phone"></i> Call Us Now
+      </a>
+      <a href="https://wa.me/919876543210?text=Hello,%20I%20would%20like%20to%20book%20an%20appointment%20at%20SmileCare%20Dental%20Clinic." target="_blank" rel="noopener" class="btn btn-whatsapp mobile-link" id="drawer-wa-btn">
+        <i data-feather="message-circle"></i> WhatsApp Us
+      </a>
+    </div>
+  </div>
+
+
+  <!-- ==========================================
+       HERO SECTION
+       ========================================== -->
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-content reveal-up">
+          <div class="badge">
+            <i data-feather="award"></i> Award-Winning Dental Excellence
+          </div>
+          <h1 class="hero-title">Your Smile, <span>Our Priority</span></h1>
+          <p class="hero-subtitle">
+            Comfortable, modern, personalized dental care — crafted to reduce anxiety and deliver a healthier, brighter smile for you and your family.
+          </p>
+
+          <div class="hero-ctas">
+            <a href="tel:+918005557890" class="btn btn-primary" id="hero-call-btn">
+              <i data-feather="phone-call"></i> Call Now
+            </a>
+            <a href="https://wa.me/919876543210?text=Hello,%20I%20would%20like%20to%20book%20an%20appointment%20at%20SmileCare%20Dental%20Clinic." target="_blank" rel="noopener" class="btn btn-whatsapp" id="hero-wa-btn">
+              <i data-feather="message-circle"></i> WhatsApp Us
+            </a>
+          </div>
+
+          <div class="hero-trust-chips" id="hero-trust-chips-container">
+            <!-- Dynamically populated from config.js -->
+          </div>
+        </div>
+
+        <div class="hero-visual-wrapper reveal-up">
+          <div class="hero-blob"></div>
+          <img src="/images/hero_dentist.jpg" alt="SmileCare Dental Specialist with Happy Patient" class="hero-img" width="560" height="420">
+
+          <!-- Floating Glass Cards -->
+          <div class="hero-floating-card hero-card-1 glass-card">
+            <div class="floating-icon">
+              <i data-feather="star"></i>
+            </div>
+            <div class="floating-text">
+              <h5>4.9 / 5 Rating</h5>
+              <p>Over 5,000+ Verified Patient Reviews</p>
+            </div>
+          </div>
+
+          <div class="hero-floating-card hero-card-2 glass-card">
+            <div class="floating-icon">
+              <i data-feather="shield-check"></i>
+            </div>
+            <div class="floating-text">
+              <h5>Painless Therapy</h5>
+              <p>Advanced Micro-Laser Tech</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========================================
+       QUICK ACTION STRIP & MOBILE BAR
+       ========================================== -->
+  <div class="quick-strip">
+    <div class="container">
+      <div class="quick-strip-grid">
+        <a href="tel:+918005557890" class="quick-card" id="quick-call-card">
+          <div class="quick-icon">
+            <i data-feather="phone-call"></i>
+          </div>
+          <div class="quick-text">
+            <h4>Call the Clinic</h4>
+            <p>Speak directly with our team and schedule your visit</p>
+          </div>
+        </a>
+
+        <a href="https://wa.me/919876543210?text=Hello,%20I%20would%20like%20to%20book%20an%20appointment%20at%20SmileCare%20Dental%20Clinic." target="_blank" rel="noopener" class="quick-card" id="quick-wa-card">
+          <div class="quick-icon">
+            <i data-feather="message-circle"></i>
+          </div>
+          <div class="quick-text">
+            <h4>WhatsApp Us</h4>
+            <p>Send us a message and our team will get back to you</p>
+          </div>
+        </a>
+
+        <a href="#contact" class="quick-card" id="quick-location-card">
+          <div class="quick-icon">
+            <i data-feather="map-pin"></i>
+          </div>
+          <div class="quick-text">
+            <h4>Visit Our Clinic</h4>
+            <p>Find our clinic location and get directions</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Persistent Mobile Bottom Bar -->
+  <div class="mobile-bottom-bar">
+    <div class="mobile-bottom-bar-grid">
+      <a href="tel:+918005557890" class="mobile-action-btn btn-main" id="mobile-bottom-call">
+        <i data-feather="phone"></i> Call
+      </a>
+      <a href="https://wa.me/919876543210?text=Hello,%20I%20would%20like%20to%20book%20an%20appointment%20at%20SmileCare%20Dental%20Clinic." target="_blank" rel="noopener" class="mobile-action-btn" style="background: rgba(37,211,102,0.15); color: #128C7E;" id="mobile-bottom-wa">
+        <i data-feather="message-circle"></i> WhatsApp
+      </a>
+      <a href="#contact" class="mobile-action-btn" id="mobile-bottom-location">
+        <i data-feather="map-pin"></i> Location
+      </a>
+    </div>
+  </div>
+
+
+  <!-- ==========================================
+       ABOUT SMILECARE (BENTO GRID)
+       ========================================== -->
+  <section class="section-about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual reveal-up">
+          <div class="about-img-mask">
+            <img src="/images/clinic_interior.jpg" alt="Tranquil Luxury Dental Clinic Suite" width="560" height="420">
+          </div>
+          <div class="about-accent-corner"></div>
+        </div>
+
+        <div class="about-content reveal-up">
+          <div class="badge badge-mint">
+            <i data-feather="heart"></i> About Our Practice
+          </div>
+          <h2>Caring for Your Smile, Every Step of the Way</h2>
+          <p>
+            At SmileCare, we believe dental visits should feel calming, transparent, and completely pain-free. Our state-of-the-art facility pairs clinical rigor with gentle, empathetic care designed to make every appointment stress-free.
+          </p>
+
+          <div class="bento-grid">
+            <div class="bento-card">
+              <div class="bento-icon">
+                <i data-feather="user-check"></i>
+              </div>
+              <h4>Experienced Dentists</h4>
+              <p>MDS specialists with over a decade of clinical precision.</p>
+            </div>
+
+            <div class="bento-card">
+              <div class="bento-icon">
+                <i data-feather="cpu"></i>
+              </div>
+              <h4>Modern Equipment</h4>
+              <p>3D intraoral scanners and soft-tissue laser systems.</p>
+            </div>
+
+            <div class="bento-card">
+              <div class="bento-icon">
+                <i data-feather="sparkles"></i>
+              </div>
+              <h4>Personalized Care</h4>
+              <p>Tailored treatment maps for your unique oral health goals.</p>
+            </div>
+
+            <div class="bento-card">
+              <div class="bento-icon">
+                <i data-feather="smile"></i>
+              </div>
+              <h4>Comfortable Treatment</h4>
+              <p>Anxiety-free, gentle procedures with computer-guided anesthesia.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========================================
+       DENTAL SERVICES SECTION
+       ========================================== -->
+  <section class="section-services" id="services">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="badge">
+          <i data-feather="layers"></i> Comprehensive Clinical Care
+        </div>
+        <h2>Specialized Dental Services</h2>
+        <p>From routine preventive checkups to complex aesthetic smile makeovers, we deliver painless clinical excellence.</p>
+      </div>
+
+      <div class="services-grid" id="services-container">
+        <!-- Rendered dynamically from config.js -->
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========================================
+       MEET OUR DOCTORS
+       ========================================== -->
+  <section class="section-doctors" id="doctors">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="badge badge-coral">
+          <i data-feather="users"></i> Expert Dental Team
+        </div>
+        <h2>Meet Our Clinical Specialists</h2>
+        <p>Our team of highly qualified dental surgeons combines years of clinical mastery with a warm, reassuring patient care philosophy.</p>
+      </div>
+
+      <div class="doctors-grid" id="doctors-container">
+        <!-- Rendered dynamically from config.js -->
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========================================
+       AWARDS & ACHIEVEMENTS TIMELINE
+       ========================================== -->
+  <section class="section-achievements" id="achievements">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="badge">
+          <i data-feather="award"></i> Proven Track Record
+        </div>
+        <h2>Awards & Professional Milestones</h2>
+        <p>A decade of commitment to pioneering high-grade dental technology, patient safety, and clinical recognition.</p>
+      </div>
+
+      <div class="timeline" id="timeline-container">
+        <!-- Rendered dynamically from config.js -->
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========================================
+       CLINIC STATISTICS (COUNT-UP)
+       ========================================== -->
+  <section class="section-stats" id="stats">
+    <div class="container">
+      <div class="stats-grid" id="stats-container">
+        <!-- Rendered dynamically from config.js -->
+      </div>
+
+      <div class="badges-strip">
+        <div class="badge-item">
+          <i data-feather="check-circle"></i> ISO 9001 Certified Clinic
+        </div>
+        <div class="badge-item">
+          <i data-feather="shield"></i> 7-Step Autoclave Sterilized
+        </div>
+        <div class="badge-item">
+          <i data-feather="award"></i> Best Dental Hygiene Center 2024
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========================================
+       SMILE TRANSFORMATION GALLERY (BEFORE/AFTER)
+       ========================================== -->
+  <section class="section-gallery" id="gallery">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="badge badge-mint">
+          <i data-feather="image"></i> Smile Makeovers
+        </div>
+        <h2>Transforming Smiles, Changing Lives</h2>
+        <p>Drag the slider left and right to explore real clinical smile transformations achieved at SmileCare.</p>
+      </div>
+
+      <div class="gallery-tabs">
+        <button class="tab-btn active" data-category="whitening">Teeth Whitening</button>
+        <button class="tab-btn" data-category="ortho">Braces & Aligners</button>
+      </div>
+
+      <div class="gallery-container reveal-up">
+        <div class="ba-slider-card">
+          <div class="ba-slider-wrapper" id="ba-slider" style="--slider-pos: 50%;">
+            <img src="/images/before_whitening.jpg" alt="Before Smile Treatment" class="ba-image ba-before" id="ba-before-img">
+            <img src="/images/after_whitening.jpg" alt="After Smile Treatment" class="ba-image ba-after" id="ba-after-img">
+
+            <div class="ba-handle" id="ba-handle">
+              <div class="ba-handle-button">
+                <i data-feather="more-vertical"></i>
+              </div>
+            </div>
+
+            <div class="ba-labels">
+              <span class="ba-label">Before</span>
+              <span class="ba-label">After Treatment</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========================================
+       WHY CHOOSE US
+       ========================================== -->
+  <section class="section-why" id="why">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="badge">
+          <i data-feather="check-square"></i> The SmileCare Advantage
+        </div>
+        <h2>Why Patients Trust SmileCare</h2>
+        <p>Built from the ground up to prioritize your peace of mind, clinical precision, and long-term oral health.</p>
+      </div>
+
+      <div class="why-grid" id="why-container">
+        <!-- Rendered dynamically from config.js -->
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========================================
+       INTERACTIVE TREATMENT FINDER
+       ========================================== -->
+  <section class="section-finder" id="finder">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="badge badge-coral">
+          <i data-feather="help-circle"></i> Interactive Symptom Guide
+        </div>
+        <h2>What Can We Help You With?</h2>
+        <p>Select your primary dental concern below to discover recommended treatment paths.</p>
+      </div>
+
+      <div class="finder-chips-wrapper" id="finder-chips">
+        <!-- Rendered dynamically from config.js -->
+      </div>
+
+      <div class="finder-result-panel reveal-up" id="finder-result-card">
+        <!-- Result card content rendered via JS -->
+      </div>
+
+      <p class="disclaimer-text">
+        * Disclaimer: This tool provides general informative guidance only and does not replace a professional clinical diagnosis during a consultation.
+      </p>
+    </div>
+  </section>
+
+
+  <!-- ==========================================
+       BOOK YOUR APPOINTMENT (DIRECT CONTACT ACTION)
+       ========================================== -->
+  <section class="section-booking" id="booking">
+    <div class="container">
+      <div class="booking-direct-card reveal-up">
+        <div class="badge badge-mint" style="margin-bottom: 20px;">
+          <i data-feather="calendar"></i> Direct Contact
+        </div>
+        <h2 style="font-size: clamp(2rem, 3.5vw, 2.75rem); margin-bottom: 16px;">Book Your Appointment</h2>
+        <p style="font-size: 1.15rem; color: var(--text-muted); max-width: 640px; margin: 0 auto 40px auto; line-height: 1.6;">
+          Ready to take care of your smile? Contact us today to schedule your appointment with our dental specialists.
+        </p>
+
+        <div class="booking-action-buttons">
+          <a href="tel:+918005557890" class="btn btn-primary btn-large-action" id="booking-call-action">
+            <i data-feather="phone-call" style="width: 24px; height: 24px;"></i> Call Us
+          </a>
+          <a href="https://wa.me/919876543210?text=Hello,%20I%20would%20like%20to%20book%20an%20appointment%20at%20SmileCare%20Dental%20Clinic." target="_blank" rel="noopener" class="btn btn-whatsapp btn-large-action" id="booking-wa-action">
+            <i data-feather="message-circle" style="width: 24px; height: 24px;"></i> WhatsApp Us
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========================================
+       PATIENT TESTIMONIALS CAROUSEL
+       ========================================== -->
+  <section class="section-testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="badge badge-mint">
+          <i data-feather="smile"></i> Patient Reviews
+        </div>
+        <h2>What Our Patients Say</h2>
+        <p>Read genuine feedback from patients who entrusted their smiles to our dental team.</p>
+      </div>
+
+      <div class="testimonial-carousel reveal-up" id="testimonial-slider-container">
+        <!-- Rendered dynamically from config.js -->
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========================================
+       FAQ ACCORDION
+       ========================================== -->
+  <section class="section-faq" id="faq">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="badge">
+          <i data-feather="help-circle"></i> Got Questions?
+        </div>
+        <h2>Frequently Asked Questions</h2>
+        <p>Here are answers to the most common queries regarding treatments, timings, and consultations.</p>
+      </div>
+
+      <div class="faq-accordion" id="faq-container">
+        <!-- Populated dynamically from config.js -->
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========================================
+       CONTACT & LOCATION SECTION
+       ========================================== -->
+  <section class="section-contact" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info-card reveal-up">
+          <div class="badge badge-coral">
+            <i data-feather="map-pin"></i> Visit Our Clinic
+          </div>
+          <h2>Contact & Location</h2>
+          <p style="margin-bottom: 28px;">We are conveniently located in Metro City with accessible parking and elevator access.</p>
+
+          <div style="display: flex; flex-direction: column; gap: 20px;">
+            <div style="display: flex; gap: 16px;">
+              <div style="width: 44px; height: 44px; border-radius: 12px; background: rgba(15,111,255,0.1); color: var(--primary-blue); display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                <i data-feather="map-pin"></i>
+              </div>
+              <div>
+                <strong style="display: block;">Clinic Address</strong>
+                <p id="contact-address-text" style="font-size: 0.9rem; margin-top: 2px;"></p>
+              </div>
+            </div>
+
+            <div style="display: flex; gap: 16px;">
+              <div style="width: 44px; height: 44px; border-radius: 12px; background: rgba(15,111,255,0.1); color: var(--primary-blue); display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                <i data-feather="clock"></i>
+              </div>
+              <div>
+                <strong style="display: block;">Operating Hours</strong>
+                <p id="contact-hours-text" style="font-size: 0.9rem; margin-top: 2px;"></p>
+              </div>
+            </div>
+
+            <div style="display: flex; gap: 16px;">
+              <div style="width: 44px; height: 44px; border-radius: 12px; background: rgba(15,111,255,0.1); color: var(--primary-blue); display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                <i data-feather="mail"></i>
+              </div>
+              <div>
+                <strong style="display: block;">Email Support</strong>
+                <p id="contact-email-text" style="font-size: 0.9rem; margin-top: 2px;"></p>
+              </div>
+            </div>
+          </div>
+
+          <div style="margin-top: 36px; display: flex; gap: 16px; flex-wrap: wrap;">
+            <a href="https://maps.google.com" target="_blank" rel="noopener" class="btn btn-primary" id="btn-get-directions">
+              <i data-feather="navigation"></i> Get Directions
+            </a>
+            <a href="tel:+918005557890" class="btn btn-secondary" id="contact-call-btn">
+              <i data-feather="phone"></i> Call Clinic
+            </a>
+          </div>
+        </div>
+
+        <div class="map-wrapper reveal-up">
+          <iframe id="google-map-iframe" src="" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========================================
+       FOOTER
+       ========================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="logo">
+            <div class="logo-icon">
+              <i data-feather="smile"></i>
+            </div>
+            <span class="logo-text">Smile<span>Care</span></span>
+          </a>
+          <p style="margin-top: 16px; margin-bottom: 24px;">
+            Delivering high-end, comfortable, and pain-free dental care for patients of all ages.
+          </p>
+          <div style="display: flex; gap: 12px;" id="footer-social-links">
+            <!-- Social icons populated via JS -->
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Our Services</a></li>
+            <li><a href="#doctors">Specialist Dentists</a></li>
+            <li><a href="#booking">Book Appointment</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul class="footer-links">
+            <li><a href="#services">General Dentistry</a></li>
+            <li><a href="#services">Laser Teeth Whitening</a></li>
+            <li><a href="#services">Single-Visit Root Canal</a></li>
+            <li><a href="#services">Clear Aligners & Braces</a></li>
+            <li><a href="#services">Titanium Dental Implants</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Emergency & Support</h4>
+          <p style="color: #8E9CAE; font-size: 0.9rem; margin-bottom: 16px;">
+            Have an urgent dental toothache or trauma? Call our emergency line 24/7.
+          </p>
+          <a href="tel:+918005557890" class="btn btn-secondary" style="background: rgba(255,255,255,0.08); color: #FFFFFF; border-color: rgba(255,255,255,0.15);">
+            <i data-feather="phone-call"></i> Emergency Call
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 SmileCare Dental Clinic. All Rights Reserved.</p>
+        <p style="color: var(--accent-mint); font-weight: 500;">
+          Demo Website Template — Easily Customizable for Your Dental Clinic
+        </p>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- ==========================================
+       MODALS & FLOATING ACTIONS
+       ========================================== -->
+  <!-- Service Detail Modal -->
+  <div class="modal-overlay" id="service-modal">
+    <div class="modal-container">
+      <div class="modal-close" id="service-modal-close">
+        <i data-feather="x"></i>
+      </div>
+      <div id="service-modal-content">
+        <!-- Rendered dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- WhatsApp Floating Action Button -->
+  <a href="https://wa.me/919876543210?text=Hello,%20I%20would%20like%20to%20book%20an%20appointment%20at%20SmileCare%20Dental%20Clinic." target="_blank" rel="noopener" class="whatsapp-float" aria-label="Chat on WhatsApp" id="fab-whatsapp">
+    <i data-feather="message-circle" style="width: 30px; height: 30px;"></i>
+  </a>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <i data-feather="arrow-up"></i>
+  </button>
+
+  <!-- Application Logic JavaScript -->
+  <script type="module" src="/js/app.js"></script>
+
+</body>
+</html>
